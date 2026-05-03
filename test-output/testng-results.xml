@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-05-03T15:46:46 IST" name="Test Suite" finished-at="2026-05-03T15:47:12 IST" duration-ms="25415">
+    <groups>
+    </groups>
+    <test started-at="2026-05-03T15:46:46 IST" name="Login Tests" finished-at="2026-05-03T15:47:12 IST" duration-ms="25415">
+      <class name="com.qa.tests.GoogleTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.qa.tests.GoogleTest@130d63be]" started-at="2026-05-03T15:46:46 IST" name="setup" finished-at="2026-05-03T15:46:56 IST" duration-ms="10127" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="invalidLoginTest()[pri:0, instance:com.qa.tests.GoogleTest@130d63be]" started-at="2026-05-03T15:46:56 IST" name="invalidLoginTest" finished-at="2026-05-03T15:47:01 IST" duration-ms="4242" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invalidLoginTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qa.tests.GoogleTest@130d63be]" started-at="2026-05-03T15:47:01 IST" name="tearDown" finished-at="2026-05-03T15:47:01 IST" duration-ms="259" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.qa.tests.GoogleTest@130d63be]" started-at="2026-05-03T15:47:01 IST" name="setup" finished-at="2026-05-03T15:47:08 IST" duration-ms="7088" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="validLoginTest()[pri:0, instance:com.qa.tests.GoogleTest@130d63be]" started-at="2026-05-03T15:47:08 IST" name="validLoginTest" finished-at="2026-05-03T15:47:11 IST" duration-ms="3395" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validLoginTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qa.tests.GoogleTest@130d63be]" started-at="2026-05-03T15:47:11 IST" name="tearDown" finished-at="2026-05-03T15:47:12 IST" duration-ms="227" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.qa.tests.GoogleTest -->
+    </test> <!-- Login Tests -->
+  </suite> <!-- Test Suite -->
+</testng-results>
